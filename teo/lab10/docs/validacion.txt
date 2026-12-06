@@ -1,0 +1,23 @@
+Validación del modelo y controladores — entorno de preparación (sin Qt 6)
+g++ (Debian 14.2.0-19) 14.2.0
+cmake version 3.31.6
+git version 2.47.3
+Configuración: cmake -S . -B /tmp/foodconnect-build -DBUILD_GUI=OFF -DCMAKE_BUILD_TYPE=Debug
+Compilación: cmake --build /tmp/foodconnect-build -j2
+Internal ctest changing into directory: /tmp/foodconnect-build
+Test project /tmp/foodconnect-build
+    Start 1: FoodConnect.ModeloYControladores
+1/1 Test #1: FoodConnect.ModeloYControladores ...   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.00 sec
+CP01 OK: organizaciones y validaciones
+CP02 OK: registro y rechazo de entradas inválidas
+CP03 OK: solicitudes
+CP04 OK: inventario
+CP05 OK: vencidos, no aprobados e incompatibles excluidos
+CP06 OK: límites y vista previa
+CP07 OK: confirmación única y actualización
+Extra OK: propuestas desactualizadas y capacidad diaria
+GUI Qt 6: no compilada ni ejecutada en este entorno.
