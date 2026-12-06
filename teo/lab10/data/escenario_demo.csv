@@ -1,0 +1,9 @@
+tipo,nombre,producto,cantidad_kg,capacidad_kg,vencimiento_relativo,aprobado
+Donante,Supermercado A,,,,,
+Beneficiario,Comedor A,,,40,,
+Beneficiario,Comedor B,,,60,,
+Beneficiario,Comedor C,,,60,,
+Donacion,Supermercado A,arroz,100,,hoy+2,si
+Solicitud,Comedor A,arroz,40,,,
+Solicitud,Comedor B,arroz,60,,,
+Solicitud,Comedor C,arroz,60,,,
