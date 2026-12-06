@@ -1,8 +1,8 @@
-/build*/
-/.cache/
-/.idea/
-/.vscode/
-CMakeUserPresets.json
-*.user
-*.exe
+build/
+build_*/
+cmake-build-*/
 *.o
+*.a
+*.so
+CMakeCache.txt
+CMakeFiles/
