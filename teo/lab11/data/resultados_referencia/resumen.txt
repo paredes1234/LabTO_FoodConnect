@@ -1,0 +1,36 @@
+Medias por escenario. Delta = multicriterio - FIFO. %: puntos porcentuales.
+
+TOTAL
+aprovechamiento_pct     FIFO=   76.2811 MULTI=   76.5587 Delta=   +0.2776
+desperdicio_pct         FIFO=    8.1440 MULTI=    5.0228 Delta=   -3.1212
+cobertura_pct           FIFO=   78.8885 MULTI=   79.1542 Delta=   +0.2657
+distancia_km            FIFO=  462.4726 MULTI=  357.2844 Delta= -105.1882
+jain                    FIFO=    0.9874 MULTI=    0.9299 Delta=   -0.0575
+tiempo_ms               FIFO=    0.0389 MULTI=    0.0682 Delta=   +0.0293
+
+BAJA
+aprovechamiento_pct     FIFO=   53.9827 MULTI=   53.9827 Delta=   +0.0000
+desperdicio_pct         FIFO=   14.4351 MULTI=   13.5269 Delta=   -0.9082
+cobertura_pct           FIFO=  100.0000 MULTI=  100.0000 Delta=   +0.0000
+distancia_km            FIFO=  453.7789 MULTI=  435.5208 Delta=  -18.2581
+jain                    FIFO=    1.0000 MULTI=    1.0000 Delta=   +0.0000
+tiempo_ms               FIFO=    0.0339 MULTI=    0.0651 Delta=   +0.0312
+
+MEDIA
+aprovechamiento_pct     FIFO=   83.9325 MULTI=   84.6707 Delta=   +0.7383
+desperdicio_pct         FIFO=    6.5961 MULTI=    1.5414 Delta=   -5.0547
+cobertura_pct           FIFO=   84.3995 MULTI=   85.1441 Delta=   +0.7446
+distancia_km            FIFO=  488.5583 MULTI=  378.2370 Delta= -110.3212
+jain                    FIFO=    0.9866 MULTI=    0.9763 Delta=   -0.0103
+tiempo_ms               FIFO=    0.0418 MULTI=    0.0792 Delta=   +0.0375
+
+ALTA
+aprovechamiento_pct     FIFO=   90.9281 MULTI=   91.0227 Delta=   +0.0947
+desperdicio_pct         FIFO=    3.4009 MULTI=    0.0000 Delta=   -3.4009
+cobertura_pct           FIFO=   52.2660 MULTI=   52.3186 Delta=   +0.0526
+distancia_km            FIFO=  445.0806 MULTI=  258.0953 Delta= -186.9853
+jain                    FIFO=    0.9757 MULTI=    0.8135 Delta=   -0.1623
+tiempo_ms               FIFO=    0.0410 MULTI=    0.0604 Delta=   +0.0194
+
+Concurrencia (medianas ms): {'1': 6.50803, '4': 2.06673}
+Speedup 4 hilos: 3.1490
