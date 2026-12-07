@@ -1,0 +1,10 @@
+/build*/
+/.cache/
+/.idea/
+/.vscode/
+CMakeUserPresets.json
+*.user
+*.exe
+*.o
+
+/resultados/
