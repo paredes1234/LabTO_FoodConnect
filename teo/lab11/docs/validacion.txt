@@ -1,0 +1,30 @@
+Validación del núcleo en entorno de preparación (Linux, GCC 14.2.0, Release, BUILD_GUI=OFF). GUI no verificada: Qt 6 no instalado.
+cmake version 3.31.6
+Internal ctest changing into directory: /tmp/fc11build
+Test project /tmp/fc11build
+    Start 1: FoodConnect.ModeloYControladores
+1/8 Test #1: FoodConnect.ModeloYControladores ...   Passed    0.00 sec
+    Start 2: FoodConnect.patrones
+2/8 Test #2: FoodConnect.patrones ...............   Passed    0.00 sec
+    Start 3: FoodConnect.fefo
+3/8 Test #3: FoodConnect.fefo ...................   Passed    0.00 sec
+    Start 4: FoodConnect.multicriterio
+4/8 Test #4: FoodConnect.multicriterio ..........   Passed    0.00 sec
+    Start 5: FoodConnect.dias
+5/8 Test #5: FoodConnect.dias ...................   Passed    0.00 sec
+    Start 6: FoodConnect.validaciones
+6/8 Test #6: FoodConnect.validaciones ...........   Passed    0.00 sec
+    Start 7: FoodConnect.experimento
+7/8 Test #7: FoodConnect.experimento ............   Passed    0.01 sec
+    Start 8: FoodConnect.rendimiento
+8/8 Test #8: FoodConnect.rendimiento ............   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 8
+
+Total Test time (real) =   0.03 sec
+30 escenarios x 2 metodos x 7 dias
+Mediana secuencial (ms): 6.50803
+Mediana 4 hilos (ms): 2.06673
+Speedup: 3.14895
+Resultados equivalentes (sin comparar tiempos)
+CSV: "data/resultados_referencia"
